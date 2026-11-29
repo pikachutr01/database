@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Bota karşı oyun: Türkçe Scrabble'da dört bota karşı oynayın (speed dial → Bota Karşı Oyna). Aç gözlü ve Hesaplı herkese, Usta ve Skor odaklı lisanslı sürümde; oyunlar ve istatistik bilgisayarda saklanır. Hamle analizi: risk analizi, ek tarama ve kelime anlamı tek pencerede. Sonuç tablosu: Değer, Harf, Sayı ve Bonus sütunları açılıp kapatılabilir. Oyun sonu: Türkçe oyunlarda skorsuz turlarla biten oyunda eldeki harfler düşülmez; kazanma olasılığı tablosu bu kurala göre yeniden eğitildi.",
-  "pub_date": "2026-11-29T19:10:18Z",
+  "version": "1.2.1",
+  "notes": "Bota karşı oyun: oyunun başında dağıtılan harflerde artık joker olmaz; jokerler ilk hamleden sonra torbadan çekilebilir. Daha önce başlamış oyunlar kendi kuralıyla sürer.",
+  "pub_date": "2026-11-29T19:43:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSlpqKzdGcDF2c0E3b0prbGIwQ0Z6Z28rczVNVFp5MEpRM0xPU2lxQk0xdUtlOFJuQVRVSkI2dnVRYU9PLzQrS3hJbFpGYndNRlJqbEdLQ1JpS2hvQlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc5NDA0CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCkRlSjdKOEZTRHp1Yll5Kzc5Yyt4eWNzK1BtRFJmYk5RN1pCUjVNcVE2K1FucXRDQWJLZ0tka3kyclAzQ0ExNlpiREZuUTNVN2k4a2YxN1RzMkFhVUF3PT0K",
-      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.2.0/Solver-1.2.0-kurulum.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSldCUUJOc2hBOGQvcitGU2tUYWVoRFdpM1dRTUlzUjZzNThoRlFicmZKWWVJSjFKaVpmMGVaWUxmUHZ0b2RIblMvQ1lPTHFMVUxkT1JoaUhDdGprd2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgxMzY2CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xCjdIUDhFYnNURlVNbGlmMkJUdkJzU2tldEdZdEt3YVRxS0lpYUtUSzNFWWp5MyszMlkyakZnR0YyQWNhWkdnTVQ1TVJSUDJzdlg3SEpKa1NGNUxxb0NnPT0K",
+      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.2.1/Solver-1.2.1-kurulum.exe"
     }
   }
 }
