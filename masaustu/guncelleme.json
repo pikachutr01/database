@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "notes": "En İyi Hamle: torbada tek taş kalınca bütün hamleler, torbada kalabilecek her taş için oyunun sonuna kadar aranır (lisanslı sürümde). Sonuç tablosu: Değer sütunu varsayılan olarak kapalı, Ayarlar'dan açılır; Harf, Sayı, Yön ve Bonus varsayılan açık (daha önce kapattığınız Bonus kapalı kalır).",
-  "pub_date": "2026-12-01T19:08:29Z",
+  "version": "1.4.0",
+  "notes": "Sonuç filtresi: işlem çubuğundaki düğmeyle sonuçları elinizdeki harflere (hariç, kesin), içerdiği harflere, harf sayısına, yöne, en az puana, bonus karesine ve jokerin harfine göre süzün; En İyi Hamle filtreye uyan hamlelerle çalışır. En İyi Hamle: torbada en az 7 taş varken taş değişimi de adaydır; arama hiç hamle bulamadığında da değnek görünür ve değişim pasla karşılaştırılır.",
+  "pub_date": "2026-12-03T19:37:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSllLb2hyNkc0WmMrMGQvUFlMT1dPSVZvUkhuSFo4WGN4WVprdDlBVElPeHRYK1RkbCsrSDF6bk43dERXVUVORDhOVTdVTXlKSkV3elFyZjZrUlVFa0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyMDk0CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCjBiM3R3RU9ZNUl3SDkxWnl3b0xpWllNSkVoL1VYNTJ0eTNMeDRBTHlpYStNMXd3bmFxS1UrdWpwU280UDNxWDQxQ0k5S1ZIOTJUd0VhZjF2NjNrVUJ3PT0K",
-      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.3.0/Solver-1.3.0-kurulum.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSlYyMlVFajk0eHZqVGxvOUFyMExGSy8zWHpvaFhTL1Y3Y1lWaDVMYmJzMWwwa2o4QURUWmxYVTMyRy8yRUhnK3paVDRVckdHcFE5b2N4YnRQa05YekFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NjMwCWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wCjl2elpMcEJaTWNuRUtVZS9TNzRoNWxYTUJPVFpMSkRJM3MwZEJTemhaU0dVV2RHWWptdVZFcEg5QVJYS0NzaVB5RitkZWQvbHptVzZCZXpVU1JJbUN3PT0K",
+      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.4.0/Solver-1.4.0-kurulum.exe"
     }
   }
 }
