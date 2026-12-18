@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "En İyi Hamle: torbada 1–14 taş kaldığında simülasyon oyunun sonuna kadar oynanır; bitişi, elde kalan taşların cezasını ve kimin bitireceğini hesaba katar. Tablo \"Oyun sonu\" başlığıyla öndeki hamlenin ortalama sonucunu ve skor girildiyse tahmini son skoru gösterir. Oyun sonu araması son skoru da yazar. Desen düzenleyicideki \"bonuslar tek puan\" ayarı kaldırıldı; bütün desenler klasik Türkçe puanlamayla çalışır. Kelime Ligi sözlük desteği kaldırıldı. Değişiklikler: masaustu/YOL_HARITASI.md, Durum.",
-  "pub_date": "2026-12-15T23:03:47Z",
+  "version": "1.5.1",
+  "notes": "En İyi Hamle: oyun sonu aramasının bulduğu senaryo tahtada canlı gösterilebilir; sizin ve rakibin hamleleri sırayla tahtaya konur, Çöz düğmesinin yerindeki düğmeyle kaldırılır.",
+  "pub_date": "2026-12-18T19:40:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSlJxb3RCajViSENjSmFZSG83a3NNR3JFMU93ckxVM2ZPdngyME43VG1Fd0h4a0hCa3E0THdlMjNmVFpRNlFKRGF5SmxvLytIM0QxMkFSQUV5OEFyYUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc1ODEyCWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCnlhb0czN0V0NEtnMWxjZGloNmdtS3kxN25uaGJCQmthNUZ3Umo4Z2NmMlVZcGJscjk3Q1BTS2VTUE5VRDg1NUxUSnhaVXpXLzF2L3I4ZGF5YlBFc0NRPT0K",
-      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.5.0/Solver-1.5.0-kurulum.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSldyTlBXdHJTQWJhcGFpbzZMVmt5Tlhwalc4MzVRTW1QY3ZUNU01bWJGa2MrSTBMSUUzZ2dkdWNiclYwM0JsU2tsVDRJLyszcm56SlM2OHU3V0hlMEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIyODE5CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4xCmhYZ1NnbUluckdTU0x5akp1UzdERDBrNkxrS1FMZW0wV3J0THdhVndISm1BSlJvYWhwZDlVT0ZVSEdFVEJ6MWNwRzRIcGN3ZmhpVDI5cDdVeWpxMkRBPT0K",
+      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.5.1/Solver-1.5.1-kurulum.exe"
     }
   }
 }
