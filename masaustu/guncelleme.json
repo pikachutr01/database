@@ -1,11 +1,11 @@
 {
-  "version": "1.5.2",
-  "notes": "Yeni yıl dilek ekranı kaldırıldı; kar yağışı ve aç/kapa anahtarı yerinde.",
-  "pub_date": "2026-12-20T14:08:55Z",
+  "version": "1.6.0",
+  "notes": "En İyi Hamle, oyun sonu: son skor iki tarafa ayrı yazılır; her hamleden sonraki skor ve sonda kimde hangi harflerin kaldığı görünür. Bulunan hamleler tahtada ileri geri izlenir. Arama daha isabetli; süresi ayrı ayarlanır, dilerseniz sonuç kesinleşene kadar sürer. Tahtalar arasında geçiş kaymalı, eski tahta yenisi gelene kadar ekranda kalır. Sonuç tablosu, üstünde panel açılınca sayfayı kaydırmadan kısalır.",
+  "pub_date": "2026-12-28T22:14:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSmRlSWJ1VmcxdlRjNTBUSVJwYXJFSWd2SUVWZ1UvTEZwYkM1ZHYzdnVERGlDOG5nL0hKN0RsYndTRDNPWXNYSnFXa0pXS2drZ21ib0JSeU5uQm84Y0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc1NzIyCWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4yCkhDN0NFNWk3TXNiS2g5U0dRanRnbFRhNm9pMER2NzZNRm42aUpqekRNbUhZOVgwUUpPa2NqbXZybVRQb0RnTlRHU1VOTEJSVnNvVkp6Mkk0WVdCL0FBPT0K",
-      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.5.2/Solver-1.5.2-kurulum.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSmEzMVZocUhpNWZuSjFBaHFhb3RFNVJPa1RYVmIrbC9BOUFjNmNlR1B6RlozUWZoYnpGOTJKVWJLdHZ6VWx4U1VCOXZNelczZ29aTEJTc1lqc204Q2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2MDI3CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCmYyUlJPMnJtTnNhVTBVVmlpQ3AzaVNrUlhqNU81NXQzQ0haeDdrSDQ0N2FHd2V4SGlFbGNZRWtJLzdpRFpPOS9ZOG8raTBOa1hEMXJvWE0wWkFEUUN3PT0K",
+      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.6.0/Solver-1.6.0-kurulum.exe"
     }
   }
 }
