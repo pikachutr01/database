@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "notes": "En İyi Hamle, oyun sonu: son skor iki tarafa ayrı yazılır; her hamleden sonraki skor ve sonda kimde hangi harflerin kaldığı görünür. Bulunan hamleler tahtada ileri geri izlenir. Arama daha isabetli; süresi ayrı ayarlanır, dilerseniz sonuç kesinleşene kadar sürer. Tahtalar arasında geçiş kaymalı, eski tahta yenisi gelene kadar ekranda kalır. Sonuç tablosu, üstünde panel açılınca sayfayı kaydırmadan kısalır.",
-  "pub_date": "2026-12-28T22:14:06Z",
+  "version": "1.7.0",
+  "notes": "En İyi Hamle, oyun sonu: sıranın sizde mi rakipte mi olduğunu seçebilirsiniz. Skor girince iki öneri: kazancı garantileyen en kısa yol ya da en çok fark; gerideyken rakibi yanıltabilecek hamle. Sonucun altındaki dallarda iki tarafın hamlelerini açıp kapatarak gezebilirsiniz. Bu hamleyi oynarsam: ön izlediğiniz hamlenin satırındaki yeşil şeride basınca yalnız o hamlenin sonucu hesaplanır. Rakibin oynayabileceği hamle varken dizide artık pas gösterilmiyor.",
+  "pub_date": "2026-12-31T20:22:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSmEzMVZocUhpNWZuSjFBaHFhb3RFNVJPa1RYVmIrbC9BOUFjNmNlR1B6RlozUWZoYnpGOTJKVWJLdHZ6VWx4U1VCOXZNelczZ29aTEJTc1lqc204Q2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk2MDI3CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCmYyUlJPMnJtTnNhVTBVVmlpQ3AzaVNrUlhqNU81NXQzQ0haeDdrSDQ0N2FHd2V4SGlFbGNZRWtJLzdpRFpPOS9ZOG8raTBOa1hEMXJvWE0wWkFEUUN3PT0K",
-      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.6.0/Solver-1.6.0-kurulum.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS1R1REduQmRKSlNwUHJaLzZxRG12ZVJub0Q0YlZZa2VwTHNaTng3U0x0Y3NVMDRPVVdYQ1lsc0FrREQzL29pYnVOYU1xM3RNb0NaUEtTNGtRVkhDeTR1ejlXd0RMaXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ4NTA1CWZpbGU6U29sdmVyIE1hc2HDvHN0w7xfMS43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4wCkdtNlNVVm5BaGpJU3piVDE3NzNkMk1SQ2dkeWN3YTArcGdYYjQ0VTJmdHBtZDdmbWh2NEZzU1V6NmJBTFMydElqWGMyRThacXlGeElwNndQNjhyQkNnPT0K",
+      "url": "https://github.com/pikachutr01/database/releases/download/masaustu-v1.7.0/Solver-1.7.0-kurulum.exe"
     }
   }
 }
